@@ -1,0 +1,31 @@
+JOGO_Finak - CAÇA AO TESOURO - GODOT 4.x
+
+COMO ABRIR
+1. Extraia o ZIP.
+2. Abra o Godot 4 e importe o arquivo project.godot.
+3. Execute o projeto com F6/F5.
+
+FLUXO
+- Menu -> apresentação da Fase 1 -> jogo.
+- A cena de desembarque do navio foi removida.
+- As fases seguintes mantêm a tela de apresentação original.
+
+ORGANIZAÇÃO
+- menu.tscn / menu.gd: menu inicial.
+- fase.tscn / fase.gd: apresentação das fases.
+- jogo.tscn / jogo.gd: HUD, mapa, ShadowBox, coordenadas, pistas e jogabilidade.
+- personagem.gd: personagem pirata e animações.
+- mapa.gd: mundo aberto 2D, câmera que acompanha o pirata, mar, ilha, trilhas, vegetação e exploração livre.
+- pato.gd: pato com camisa e bandeira do Corinthians.
+- game.gd: estado global, transições e estilos.
+- fim.tscn / fim.gd: encerramento.
+
+MOVIMENTAÇÃO
+- Use W/A/S/D ou as setas para caminhar livremente pelo cenário.
+- Na segunda fase, Q/E/Z/C também permitem andar na diagonal.
+- A câmera acompanha o personagem enquanto ele explora a ilha.
+- O mini mapa do pergaminho mostra a ilha e o X vermelho do tesouro.
+- Os botões direcionais continuam disponíveis para deslocamentos curtos.
+
+TESTE
+O ZIP foi recriado e sua integridade foi verificada. Não foi possível executar o projeto no motor Godot neste ambiente.
